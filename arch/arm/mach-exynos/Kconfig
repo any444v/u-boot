@@ -152,6 +152,12 @@ config TARGET_CHAGALL_WIFI
 	select EXYNOS5420
 	select OF_CONTROL
 
+config TARGET_N1A3G
+	bool "N1A 3G board"
+	select EXYNOS5_DT
+	select EXYNOS5420
+	select OF_CONTROL
+
 config TARGET_N1AWIFI
 	bool "N1A WiFi board"
 	select EXYNOS5_DT

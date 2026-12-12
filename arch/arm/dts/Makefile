@@ -23,6 +23,7 @@ dtb-$(CONFIG_ARCH_EXYNOS5) += exynos5250-arndale.dtb \
 	exynos5250-snow.dtb \
 	exynos5250-spring.dtb \
 	exynos5250-smdk5250.dtb \
+	exynos5420-n1a3g.dtb \
 	exynos5420-n1awifi.dtb \
 	exynos5420-n2awifi.dtb \
 	exynos5420-smdk5420.dtb \

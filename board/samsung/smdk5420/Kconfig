@@ -14,6 +14,22 @@ config SYS_CONFIG_NAME
 
 endif
 
+if TARGET_N1A3G
+
+config ENV_SOURCE_FILE
+	default "galaxy-tab-pro"
+
+config SYS_BOARD
+	default "smdk5420"
+
+config SYS_VENDOR
+	default "samsung"
+
+config SYS_CONFIG_NAME
+	default "n1a3g"
+
+endif
+
 if TARGET_N1AWIFI
 
 config ENV_SOURCE_FILE
